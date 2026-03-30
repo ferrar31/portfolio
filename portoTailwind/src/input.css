@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: oklch(60% 0.118 184.704);
+    --color-dark: oklch(0% 0.118 184.704);
+}
+
+/* Navbar Fixed */
+.navbar-fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    z-index: 9999;
+}
